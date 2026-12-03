@@ -1,0 +1,18 @@
+{
+  "release": "2026-12-03",
+  "devices": [
+    {
+      "old": "EMUK MacroLab 0.1.amxd",
+      "name": "Kuwa MacroLab 0.1.amxd",
+      "title": "MacroLab",
+      "slug": "macrolab",
+      "group": "macrolab",
+      "published_before_sha256": "116f8cf09245d110783c9a6d516815f988b0c78bd9fa49eea2c78b9bbe03b03c",
+      "sha256": "014936f85136407fe73a38d083f36965799b364cb5b155aee4db4201bf59e006",
+      "bytes": 265200,
+      "repository": "kuwa-macrolab",
+      "parameter_identity_preserved": true,
+      "embedded_support_code_preserved": true
+    }
+  ]
+}
